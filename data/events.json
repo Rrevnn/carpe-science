@@ -44687,6 +44687,35 @@
   ]
  },
  {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Карла Маркса, 57",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-16",
+  "desc": "Лекция о том, как нейросети и алгоритмы меняют представление об авторстве в современном искусстве.",
+  "district": "ПФО",
+  "field": "art",
+  "kind": "event",
+  "online": false,
+  "org": "Уточняйте у организатора",
+  "place": "Галерея современного искусства ГМИИ РТ",
+  "price": "от 300 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/khudozhnik-ili-algoritm-kto-sozdaiot-iskusstvo-v-xxi-veke",
+  "srcName": "Яндекс Афиша",
+  "time": "15:30",
+  "title": "Художник или алгоритм: кто создаёт искусство в XXI веке?",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261216-kazan-hudozhnik-ili-algoritm",
+  "subjects": [
+   "inf",
+   "art"
+  ]
+ },
+ {
   "addedAt": "2026-12-08T05:50:00Z",
   "addr": "Зубовский бульвар",
   "aud": "Для всех",
@@ -45594,6 +45623,34 @@
   "id": "a20261217-itmo-grigorieva-muzei-potrebitel",
   "subjects": [
    "econ",
+   "art"
+  ]
+ },
+ {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Карла Маркса, 57",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-17",
+  "desc": "Лекция о том, как художники разных эпох изображали зиму и праздники.",
+  "district": "ПФО",
+  "field": "art",
+  "kind": "event",
+  "online": false,
+  "org": "Уточняйте у организатора",
+  "place": "Галерея современного искусства ГМИИ РТ",
+  "price": "от 500 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/igristoe-novogodnee-iskusstvo-zima-i-prazdniki-na-velikikh-kholstakh",
+  "srcName": "Яндекс Афиша",
+  "time": "18:30",
+  "title": "Игристое новогоднее искусство: зима и праздники на великих холстах",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261217-kazan-igristoe-novogodnee-iskusstvo",
+  "subjects": [
    "art"
   ]
  },
@@ -46512,6 +46569,64 @@
   "subjects": [
    "hist",
    "ling"
+  ]
+ },
+ {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Карла Маркса, 57",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-18",
+  "desc": "Лекция о художнике-авангардисте Павле Мансурове, ученике Малевича, и его связи с Казанью.",
+  "district": "ПФО",
+  "field": "art",
+  "kind": "event",
+  "online": false,
+  "org": "Уточняйте у организатора",
+  "place": "Галерея современного искусства ГМИИ РТ",
+  "price": "от 250 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/pavel-mansurov-uchenik-malevicha-kazanskaia-istoriia-khudozhnika",
+  "srcName": "Яндекс Афиша",
+  "time": "17:00",
+  "title": "Павел Мансуров — ученик Малевича. Казанская история художника",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261218-kazan-mansurov-uchenik-malevicha",
+  "subjects": [
+   "hist",
+   "art"
+  ]
+ },
+ {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Пушкина, 86",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-18",
+  "desc": "Лекция об истории краж, подделок и уничтожения знаменитых произведений искусства.",
+  "district": "ПФО",
+  "field": "art",
+  "kind": "event",
+  "online": false,
+  "org": "Национальная библиотека РТ",
+  "place": "Национальная библиотека Республики Татарстан",
+  "price": "от 250 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/pokushenie-na-iskusstvo-kak-pokhishchali-poddelyvali-unichtozhali-velikie-shedevry",
+  "srcName": "Яндекс Афиша",
+  "time": "18:30",
+  "title": "Покушение на искусство: как похищали, подделывали, уничтожали великие шедевры",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261218-kazan-pokushenie-na-iskusstvo",
+  "subjects": [
+   "hist",
+   "art"
   ]
  },
  {
@@ -50005,6 +50120,34 @@
   ]
  },
  {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Карла Маркса, 57",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-25",
+  "desc": "Лекция о тёмных и пугающих образах рождественских праздников в искусстве и культуре.",
+  "district": "ПФО",
+  "field": "art",
+  "kind": "event",
+  "online": false,
+  "org": "Уточняйте у организатора",
+  "place": "Галерея современного искусства ГМИИ РТ",
+  "price": "от 250 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/rozhdestvenskii-koshmar-obratnaia-storona-prazdnika-v-iskusstve-i-kulture",
+  "srcName": "Яндекс Афиша",
+  "time": "18:00",
+  "title": "Рождественский кошмар. Обратная сторона праздника в искусстве и культуре",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261225-kazan-rozhdestvenskiy-koshmar",
+  "subjects": [
+   "art"
+  ]
+ },
+ {
   "addedAt": "2026-11-24T20:30:00Z",
   "addr": "ул. 12 Сентября, 7а",
   "aud": "Уточняйте у организатора",
@@ -50423,6 +50566,91 @@
   ]
  },
  {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Карла Маркса, 57",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-27",
+  "desc": "Лекция о том, как устроена астрофотография и как снимать объекты, невидимые невооружённым глазом.",
+  "district": "ПФО",
+  "field": "space",
+  "kind": "event",
+  "online": false,
+  "org": "Уточняйте у организатора",
+  "place": "Галерея современного искусства ГМИИ РТ",
+  "price": "от 350 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/astrofotografiia-kak-sfotografirovat-to-chto-ne-vidno-glazom",
+  "srcName": "Яндекс Афиша",
+  "time": "13:30",
+  "title": "Астрофотография. Как сфотографировать то, что не видно глазом",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261227-kazan-astrofotografiya",
+  "subjects": [
+   "astro"
+  ]
+ },
+ {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Карла Маркса, 57",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-27",
+  "desc": "Лекция об истории фотографии на примере праздничных рождественских снимков — от дагерротипа до смартфона.",
+  "district": "ПФО",
+  "field": "media",
+  "kind": "event",
+  "online": false,
+  "org": "Уточняйте у организатора",
+  "place": "Галерея современного искусства ГМИИ РТ",
+  "price": "от 350 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/ot-dagerrotipa-do-smartfona-rozhdestvenskii-kadr-skvoz-veka",
+  "srcName": "Яндекс Афиша",
+  "time": "12:00",
+  "title": "От дагерротипа до смартфона: рождественский кадр сквозь века",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261227-kazan-ot-dagerrotipa-do-smartfona",
+  "subjects": [
+   "hist"
+  ]
+ },
+ {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "ул. Пушкина, 86",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2026-12-27",
+  "desc": "Лекция о художницах и меценатках, которым пришлось добиваться признания в мире искусства.",
+  "district": "ПФО",
+  "field": "art",
+  "kind": "event",
+  "online": false,
+  "org": "Национальная библиотека РТ",
+  "place": "Национальная библиотека Республики Татарстан",
+  "price": "от 300 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/velikie-zhenshchiny-v-istorii-iskusstva-kak-probivali-sebe-put-khudozhnitsy-i-metsenatki",
+  "srcName": "Яндекс Афиша",
+  "time": "15:00",
+  "title": "Великие женщины в истории искусства. Как пробивали себе путь художницы и меценатки",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20261227-kazan-velikie-zhenshchiny-v-iskusstve",
+  "subjects": [
+   "hist",
+   "art"
+  ]
+ },
+ {
   "addedAt": "2026-12-05T06:30:00Z",
   "aud": "Родители",
   "auto": true,
@@ -50816,6 +51044,34 @@
   "id": "a20270104-pryamaya-surkov-chtenie-so-smyslom",
   "subjects": [
    "lit"
+  ]
+ },
+ {
+  "addedAt": "2026-12-15T19:30:00Z",
+  "addr": "Казанский кремль",
+  "aud": "Уточняйте у организатора",
+  "auto": true,
+  "city": "Казань",
+  "d": "2027-01-05",
+  "desc": "Лекция о художнике Х. Якупове и о зарубежных творческих поездках советских художников.",
+  "district": "ПФО",
+  "field": "art",
+  "kind": "event",
+  "online": false,
+  "org": "Уточняйте у организатора",
+  "place": "Галерея «Хазинэ» (Казанский кремль)",
+  "price": "от 300 ₽",
+  "reg": "Билеты на Яндекс Афише",
+  "src": "https://afisha.yandex.ru/kazan/lectures/kh-iakupov-i-zagranichnye-poezdki-sovetskikh-khudozhnikov",
+  "srcName": "Яндекс Афиша",
+  "time": "13:00",
+  "title": "Х. Якупов и заграничные поездки советских художников",
+  "type": "lecture",
+  "verified": false,
+  "who": "Уточняйте у организатора",
+  "id": "a20270105-kazan-yakupov-zagranichnye-poezdki",
+  "subjects": [
+   "art"
   ]
  },
  {
